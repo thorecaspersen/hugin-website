@@ -22,8 +22,8 @@ Skriv gerne hvilken iOS-version du kører, og hvad du gjorde lige før problemet
 
 <h3>Virker Hugin uden konto?</h3>
 <p>Ja. Påmindelser, notifikationer, widgets, steder og eksport virker fra første start, uden
-konto og uden net. Påmindelserne ligger i en database på telefonen. Kun venner og delte
-påmindelser kræver, at du er logget ind.</p>
+konto og uden net. Påmindelserne ligger i en database på telefonen. Kun sikkerhedskopi, venner og
+delte påmindelser kræver, at du er logget ind.</p>
 
 <h3>Hvorfor logge ind?</h3>
 <p>Af to grunde. Dine påmindelser, deres historik, dine ændringer og dine steder bliver
@@ -70,15 +70,17 @@ før du logger ud, for de går tabt.</p>
 
 <h3>Hvordan sletter jeg min konto?</h3>
 <p>I appen: <b>Indstillinger → Konto og sikkerhedskopi → Slet konto</b>. Det kræver forbindelse.
-Alt sikkerhedskopieret slettes fra serveren, og dine påmindelser forsvinder fra telefonen. En
-delt påmindelse, du ejer, går videre til en anden, der er med. Det står forklaret i
-<a href="/privacy/">privatlivspolitikken</a>. Oprettede du kontoen med Apple, så fjern også
-Hugin bagefter: Indstillinger → dit navn → Log ind med Apple → Hugin → Slet.</p>
+Indholdet af alt sikkerhedskopieret slettes fra serveren; tilbage står kun tomme rækker, som
+<a href="/privacy/">privatlivspolitikken</a> beskriver. Dine påmindelser forsvinder fra
+telefonen. En delt påmindelse, du ejer, går videre til en anden, der er med. Oprettede du
+kontoen med Apple, så fjern også Hugin bagefter: Indstillinger → dit navn → Log ind med Apple → Hugin → Slet.</p>
 
 <h3>Hvor ligger mine data?</h3>
 <p>Uden konto kun på din telefon. Med konto ligger sikkerhedskopien — påmindelser, historik,
 steder, venner og delte påmindelser — i EU, på servere i Nordeuropa. <b>Login-tjenesten er
-hostet i USA</b>, så din e-mailadresse og dit bruger-id opbevares der. Det er beskrevet i
+hostet i USA</b>, så din e-mailadresse, dit bruger-id, din adgangskode som hash, hvis du bruger
+en, og for hver login-session IP-adressen, det omtrentlige område ud fra den og enhedstypen
+opbevares der. Det er beskrevet i
 <a href="/privacy/">privatlivspolitikken</a>.</p>
 
 <h3>Hvordan kontakter jeg jer?</h3>
@@ -92,7 +94,7 @@ Please mention your iOS version and what you did just before the problem appeare
 
 <h3>Does Hugin work without an account?</h3>
 <p>Yes. Reminders, notifications, widgets, places and export work from the first launch, with no
-account and no connection. Reminders live in a database on the phone. Only friends and shared
+account and no connection. Reminders live in a database on the phone. Only backup, friends and shared
 reminders need you to be signed in.</p>
 
 <h3>Why sign in?</h3>
@@ -121,7 +123,7 @@ the first time, and your reminders come back from the backup.</p>
 <h3>I am not getting notifications</h3>
 <p>Hugin can only remind you if notifications are allowed. Check <b>Settings → Notifications →
 Hugin</b> on the phone. Turn on <b>Time Sensitive Notifications</b> too, so reminders come through
-even while a Focus is on. Under Settings → Health in the app you can see whether notifications are
+even while a Focus is on. Under Settings → Status in the app you can see whether notifications are
 allowed.</p>
 
 <h3>What is my location used for?</h3>
@@ -139,16 +141,17 @@ because they will be lost.</p>
 
 <h3>How do I delete my account?</h3>
 <p>In the app: <b>Settings → Account and backup → Delete account</b>. It needs a connection.
-Everything backed up is deleted from the server, and your reminders leave the phone. A shared
-reminder you own passes to someone else in it. This is explained in the
-<a href="/privacy/">privacy policy</a>. If you created the account with Apple, remove Hugin there
-too afterwards: Settings → your name → Sign in with Apple → Hugin → Delete.</p>
+The content of everything backed up is deleted from the server; only empty rows remain, as
+<a href="/privacy/#en">the privacy policy</a> describes. Your reminders leave the phone. A shared
+reminder you own passes to someone else in it. If you created the account with Apple, remove
+Hugin there too afterwards: Settings → your name → Sign in with Apple → Hugin → Delete.</p>
 
 <h3>Where is my data stored?</h3>
 <p>Without an account, only on your phone. With an account the backup — reminders, history,
 places, friends and shared reminders — is in the EU, on servers in North Europe. <b>The sign-in
-service is hosted in the USA</b>, so your email address and user ID are stored there. This is set
-out in the <a href="/privacy/">privacy policy</a>.</p>
+service is hosted in the USA</b>, so your email address, your user ID, your password as a hash if
+you use one, and for each sign-in session the IP address, the approximate area worked out from it,
+and the device type are stored there. This is set out in the <a href="/privacy/">privacy policy</a>.</p>
 
 <h3>How do I contact you?</h3>
 <p>Email <a href="mailto:hugin@thore.me">hugin@thore.me</a>. Hugin is made by a private

@@ -15,7 +15,7 @@
 </header>
 
 <h1>Privatlivspolitik</h1>
-<p class="date">Senest opdateret 29. november 2026</p>
+<p class="date">Senest opdateret 1. december 2026</p>
 
 <p class="lede">Hugin er en påmindelsesapp. Den virker uden konto, og så ligger dine
 påmindelser kun på din telefon. Logger du ind, bliver de sikkerhedskopieret, og du kan dele
@@ -40,7 +40,9 @@ Clerk kontaktes først, når du trykker på en af knapperne for at logge ind.</p
 sikkerhedskopieret, og for at bruge venner og delte påmindelser. De påmindelser, du havde, før
 du loggede ind, flytter med ind på kontoen.</p>
 <p>Alt herunder er knyttet til din konto, bruges udelukkende til appens funktion, og
-<b>intet af det bruges til sporing</b>.</p>
+<b>intet af det bruges til sporing</b>. Grundlaget er aftalen med dig, når du logger ind (GDPR
+artikel 6, stk. 1, litra b) — sikkerhedskopi, venner og deling — og dit samtykke (litra a) til
+steder, som du giver i iOS' spørgsmål om placering og kan trække tilbage i Indstillinger.</p>
 
 <table>
 <tr><th>Data</th><th>Hvorfor</th></tr>
@@ -50,7 +52,7 @@ du loggede ind, flytter med ind på kontoen.</p>
 <tr><td><b>Enheds-id og push-token</b></td><td>Et tilfældigt id, som appen laver på telefonen, følger med, så en besked ikke sendes tilbage til den telefon, der lavede ændringen. Push-tokenet — Apples adresse til telefonen — registreres kun, når du har en vennekode, en ven eller en delt påmindelse, så en besked om en delt påmindelse når frem.</td></tr>
 <tr><td><b>Placering</b></td><td>Lige efter du har gjort noget ved en påmindelse, gemmes ét sted (ca. 100 m), så du kan se det på et kort. Det er én placering pr. handling — aldrig løbende, aldrig sporing, og appen følger ikke din placering i baggrunden. Afkrydsninger inde i en notifikation får aldrig et sted. Med “Altid” får en handling fra låseskærmen også sit sted. Dine venner ser aldrig, hvor du er. <b>Frivillig</b> — siger du nej, virker hele appen uændret. Slå det fra under Indstillinger → Placering → Gem steder, eller slet det hele med Slet alle placeringsdata.</td></tr>
 <tr><td><b>Venner</b></td><td>Hvem du er venner med, og hvem du har blokeret — kun dem, du selv har tilføjet med en vennekode. Bruges kun til venner og delte påmindelser.</td></tr>
-<tr><td><b>Dit indhold</b></td><td>Dine påmindelser — titler, noter, tjeklister og rytmer — deres historik, dine ændringer og dine standardindstillinger. En delt påmindelse ser de, du deler den med: hele påmindelsen — titel, noter, tjekliste og hvornår den kommer — hvem der svarer, og om du har den på pause.</td></tr>
+<tr><td><b>Dit indhold</b></td><td>Dine påmindelser — titler, noter, tjeklister og rytmer — deres historik, dine ændringer og dine standardindstillinger. En delt påmindelse ser de, du deler den med: hele påmindelsen — titel, noter, tjekliste og hvornår den kommer, i din tidszone — hvem der svarer, om du har den på pause, om den er nået frem til din telefon, og om din telefon får notifikationer. Aldrig hvor du er.</td></tr>
 </table>
 
 <p>Hugin læser <b>ikke</b> telefonens kontakter, og vi indsamler ikke fotos, helbredsdata, betalingsdata eller reklame-id'er.
@@ -68,13 +70,15 @@ endnu ikke er sikkerhedskopieret, siger appen hvor mange, før du logger ud, for
   <p>Du kan slette din konto i appen under <b>Indstillinger → Konto og sikkerhedskopi → Slet
   konto</b>. Det kræver forbindelse.</p>
   <p>Serveren fjerner med det samme indholdet af alt, der er sikkerhedskopieret: titler, rytmer,
-  noter, historik, dit viste navn og koordinaterne på dine steder. Rækkerne bliver stående uden
-  indhold, markeret som slettede. Dine venskaber, anmodninger og blokeringer ophører, din
-  vennekode bliver aldrig udstedt igen, og dine telefoner får aldrig en push-besked igen.
+  noter, tjeklister, historikkens detaljer, dit viste navn og koordinaterne på dine steder. Tilbage står kun
+  tomme rækker markeret som slettede: interne id'er (kontoens, telefonens og den slettede
+  login-kontos), din gamle vennekode, så den aldrig bliver givet til en anden, og for hver
+  handling hvad slags den var og hvornår. Ingen titel, tekst, navn eller sted. Dine venskaber,
+  anmodninger og blokeringer ophører, og dine telefoner får aldrig en push-besked igen.
   Derefter slettes din konto hos login-tjenesten, og påmindelserne forsvinder fra telefonen.</p>
-  <p><b>Delte påmindelser.</b> En delt påmindelse, du ejer, går videre til en anden, der er med
-  — den, der længst har kunnet redigere, ellers den, der har været med længst — og vedkommende
-  får besked. Er der ingen andre, slettes den. I de delte påmindelser, du var med i, står du
+  <p><b>Delte påmindelser.</b> En påmindelse, du har delt, bliver hos dem, du delte den med — med
+  sin tekst — og går videre til en af dem. Den, der længst har kunnet redigere, ellers den, der
+  har været med længst, overtager den og får besked. Er der ingen andre, slettes den. I de delte påmindelser, du var med i, står du
   derefter som “Tidligere deltager” i de andres historik.</p>
   <p>Oprettede du kontoen med Apple, så fjern også Hugin bagefter: Indstillinger → dit navn →
   Log ind med Apple → Hugin → Slet.</p>
@@ -83,8 +87,9 @@ endnu ikke er sikkerhedskopieret, siger appen hvor mange, før du logger ud, for
 <h2>Hvem behandler data for os</h2>
 <table>
 <tr><th>Leverandør</th><th>Rolle</th><th>Hvor</th></tr>
-<tr><td><b>Clerk</b></td><td>Login og kontostyring: e-mailadresse, bruger-id og det navn, Apple eller Google giver videre.</td><td><b>USA</b></td></tr>
-<tr><td><b>Microsoft Azure</b></td><td>Server og database — sikkerhedskopien af dine påmindelser, deres historik og steder, dine venner og delte påmindelser, dit viste navn og push-tokens.</td><td><b>EU</b> (North Europe)</td></tr>
+<tr><td><b>Clerk</b></td><td>Login og kontostyring: e-mailadresse, bruger-id, det navn, Apple eller Google giver videre, din adgangskode, hvis du bruger en (gemt som hash), og for hver login-session IP-adressen, det omtrentlige område ud fra den og enhedstypen.</td><td><b>USA</b></td></tr>
+<tr><td><b>Microsoft Azure</b></td><td>Server og database — sikkerhedskopien af dine påmindelser, deres historik og steder, dine venner og delte påmindelser, dit viste navn og push-tokens — og serverens anmodningslog (hvilket kald, hvornår, svaret og det omtrentlige område ud fra IP-adressen), gemt i 90 dage.</td><td><b>EU</b> (North Europe)</td></tr>
+<tr><td><b>one.com</b></td><td>Står for postkassen <a href="mailto:hugin@thore.me">hugin@thore.me</a>: en anmeldelse eller en supportmail, du sender, ligger dér.</td><td><b>Danmark</b></td></tr>
 <tr><td><b>Apple</b></td><td>Push-beskeder (APNs), “Log ind med Apple” og kortbillederne i appens kort.</td><td>USA</td></tr>
 <tr><td><b>Google</b></td><td>Kun hvis du vælger at logge ind med Google.</td><td>USA</td></tr>
 </table>
@@ -92,8 +97,10 @@ endnu ikke er sikkerhedskopieret, siger appen hvor mange, før du logger ud, for
 <h2>Overførsel til USA</h2>
 <div class="note">
   <p><b>Login-tjenesten er hostet i USA.</b> Hugin bruger Clerk til at håndtere konti, og Clerk
-  opbevarer sine data på servere i USA. Det betyder, at <b>din e-mailadresse, dit bruger-id og
-  et navn fra Apple eller Google overføres til og opbevares uden for EU/EØS</b>.</p>
+  opbevarer sine data på servere i USA. Det betyder, at <b>din e-mailadresse, dit bruger-id,
+  et navn fra Apple eller Google, din adgangskode som hash, hvis du bruger en, og for hver
+  login-session IP-adressen, det omtrentlige område ud fra den og enhedstypen overføres til og
+  opbevares uden for EU/EØS</b>.</p>
   <p><b>Selve sikkerhedskopien gør det ikke.</b> Dine påmindelser, deres historik, dine steder,
   dit viste navn og dine push-tokens ligger i en database i <b>Nordeuropa</b> og forlader ikke
   EU.</p>
@@ -105,9 +112,11 @@ endnu ikke er sikkerhedskopieret, siger appen hvor mange, før du logger ud, for
 </div>
 
 <h2>Hvor længe gemmer vi det</h2>
-<p>Så længe du har en konto. Sletter du kontoen, sker det beskrevet ovenfor med det samme.
-Databasesikkerhedskopier opbevares i 14 dage og overskrives derefter. Uden konto ligger alt
-kun på telefonen og forsvinder, når du sletter appen.</p>
+<p>Så længe du har en konto. Sletter du kontoen, er der derefter kun de tomme rækker, der er
+beskrevet ovenfor, tilbage. Databasesikkerhedskopier opbevares i 14 dage og overskrives
+derefter. Slettet indhold kan derfor ligge i en sikkerhedskopi i op til 14 dage, før den
+overskrives. Serverens anmodningslog opbevares i 90 dage. Uden konto ligger alt kun på telefonen
+og forsvinder, når du sletter appen.</p>
 
 <h2>Dine rettigheder</h2>
 <p>Du kan til enhver tid trække dit samtykke tilbage: slå steder fra under Indstillinger → Placering, log ud, eller slet kontoen. Efter GDPR har du ret til indsigt, berigtigelse, sletning, begrænsning og dataportabilitet.
@@ -116,14 +125,20 @@ kan du selv hente under Indstillinger → Dine data → Eksportér som CSV. Alt 
 skrive til <a href="mailto:hugin@thore.me">hugin@thore.me</a>. Du kan klage
 til <a href="https://www.datatilsynet.dk">Datatilsynet</a>.</p>
 
+<h2 id="slet-konto">Slet din konto uden appen</h2>
+<p>Skriv til <a href="mailto:hugin@thore.me">hugin@thore.me</a> fra den adresse, du logger ind
+med (med “Skjul min e-mail”: nævn dit viste navn eller din vennekode), så sletter vi kontoen som
+beskrevet ovenfor inden for 30 dage.</p>
+
 <h2>Børn</h2>
 <p>Hugin er ikke rettet mod børn under 13 år, og vi indsamler ikke bevidst data om dem.</p>
 
 <h2>Ændringer</h2>
-<p>Ændrer vi denne politik, opdaterer vi datoen øverst. Væsentlige ændringer varsles i appen.</p>
+<p>Ændrer vi denne politik, skriver vi det på denne side og opdaterer datoen øverst.</p>
 
 <div class="lang">
 <h2 id="en">In English</h2>
+<p class="date">Last updated 1 December 2026</p>
 
 <h3>Who is responsible</h3>
 <p>Hugin is run by a private individual in Denmark. Contact:
@@ -143,7 +158,9 @@ service Clerk is contacted only once you tap one of the buttons to sign in.</p>
 and to use friends and shared reminders. The reminders you had before signing in move into the
 account.</p>
 <p>Everything below is linked to your account, used solely for app functionality, and
-<b>none of it is used for tracking</b>.</p>
+<b>none of it is used for tracking</b>. The basis is the agreement with you when you sign in (GDPR
+Article 6(1)(b)) — backup, friends and sharing — and your consent (6(1)(a)) for places, which you
+give in iOS's location prompt and can withdraw in Settings.</p>
 <table>
 <tr><th>Data</th><th>Why</th></tr>
 <tr><td><b>Email address</b></td><td>Sign-in. If you use Apple's “Hide My Email”, we only ever get Apple's relay address, never your real one. Your friends never see the address.</td></tr>
@@ -152,7 +169,7 @@ account.</p>
 <tr><td><b>Device ID and push token</b></td><td>A random ID the app makes on the phone travels along, so a notification is not sent back to the phone that made the change. The push token — Apple's address for the phone — is registered only once you have a friend code, a friend or a shared reminder, so a notification about a shared reminder reaches you.</td></tr>
 <tr><td><b>Location</b></td><td>Right after you act on a reminder, one place is saved (about 100&nbsp;m), so you can see it on a map. One location per action — never continuous, never tracking, and the app does not follow your location in the background. Ticks inside a notification never get a place. With “Always”, an action from the Lock Screen gets its place too. Your friends never see where you are. <b>Optional</b> — decline and the whole app works unchanged. Turn it off under Settings → Location → Save places, or remove it all with Delete all location data.</td></tr>
 <tr><td><b>Friends</b></td><td>Who you are friends with, and who you have blocked — only people you added yourself with a friend code. Used only for friends and shared reminders.</td></tr>
-<tr><td><b>Your content</b></td><td>Your reminders — titles, notes, checklists and rhythms — their history, your edits and your default settings. The people you share a reminder with see the whole reminder — its title, notes, checklist and when it comes — who answers, and whether you have it paused.</td></tr>
+<tr><td><b>Your content</b></td><td>Your reminders — titles, notes, checklists and rhythms — their history, your edits and your default settings. The people you share a reminder with see the whole reminder — its title, notes, checklist and when it comes, in your time zone — who answers, whether you have it paused, whether it has reached your phone, and whether your phone gets notifications. Never where you are.</td></tr>
 </table>
 <p>Hugin does <b>not</b> read your phone's contacts, and we do not collect photos, health data, payment data or
 advertising identifiers. There are no analytics or crash-reporting tools in the app.</p>
@@ -168,13 +185,15 @@ the app tells you how many before you sign out, because they will be lost.</p>
 <p>You can delete your account in the app under <b>Settings → Account and backup → Delete
 account</b>. It needs a connection.</p>
 <p>The server immediately removes the content of everything backed up: titles, rhythms, notes,
-history, your display name and the coordinates of your places. The rows stay behind with no
-content, marked as deleted. Your friendships, requests and blocks end, your friend code is never
-issued again, and your phones never get a push notification again. Then your account at the
-sign-in service is deleted, and the reminders leave the phone.</p>
-<p><b>Shared reminders.</b> A shared reminder you own passes to someone else in it — whoever has
-been able to edit it longest, otherwise whoever has been in it longest — and they are told. If
-there is nobody else, it is deleted. In the shared reminders you were part of, you then appear as
+checklists, the details of the history, your display name and the coordinates of your places. What remains
+are only empty rows marked as deleted: internal ids (the account's, the phone's and the deleted
+sign-in account's), your old friend code, so that it is never given to anyone else, and for each
+action its kind and time. No title, text, name or place. Your friendships, requests and blocks
+end, and your phones never get a push notification again. Then your account at the sign-in
+service is deleted, and the reminders leave the phone.</p>
+<p><b>Shared reminders.</b> A reminder you shared stays with the people you shared it with, with
+its text, and passes to one of them. Whoever has been able to edit it longest, otherwise whoever
+has been in it longest, takes it over and is told. If there is nobody else, it is deleted. In the shared reminders you were part of, you then appear as
 “Former member” in the others' history.</p>
 <p>If you created the account with Apple, remove Hugin there too afterwards: Settings → your name
 → Sign in with Apple → Hugin → Delete.</p>
@@ -182,14 +201,17 @@ there is nobody else, it is deleted. In the shared reminders you were part of, y
 <h3>Processors, and transfer to the USA</h3>
 <table>
 <tr><th>Provider</th><th>Role</th><th>Where</th></tr>
-<tr><td><b>Clerk</b></td><td>Sign-in and account management: email address, user ID and the name Apple or Google passes on.</td><td><b>USA</b></td></tr>
-<tr><td><b>Microsoft Azure</b></td><td>Server and database — the backup of your reminders, their history and places, your friends and shared reminders, your display name and push tokens.</td><td><b>EU</b> (North Europe)</td></tr>
+<tr><td><b>Clerk</b></td><td>Sign-in and account management: email address, user ID, the name Apple or Google passes on, your password if you use one (stored as a hash), and for each sign-in session the IP address, the approximate area worked out from it, and the device type.</td><td><b>USA</b></td></tr>
+<tr><td><b>Microsoft Azure</b></td><td>Server and database — the backup of your reminders, their history and places, your friends and shared reminders, your display name and push tokens — and the server's request log (which call, when, how it was answered, and the approximate area worked out from the IP address), kept for 90 days.</td><td><b>EU</b> (North Europe)</td></tr>
+<tr><td><b>one.com</b></td><td>Hosts the mailbox <a href="mailto:hugin@thore.me">hugin@thore.me</a>: a report or a support mail you send is stored there.</td><td><b>Denmark</b></td></tr>
 <tr><td><b>Apple</b></td><td>Push notifications (APNs), Sign in with Apple, and the tiles of the map in the app.</td><td>USA</td></tr>
 <tr><td><b>Google</b></td><td>Only if you choose to sign in with Google.</td><td>USA</td></tr>
 </table>
 <p><b>The sign-in service is hosted in the United States.</b> Hugin uses Clerk for accounts, and
-Clerk stores its data on servers in the USA. That means <b>your email address, your user ID and a
-name from Apple or Google are transferred to and stored outside the EU/EEA</b>.</p>
+Clerk stores its data on servers in the USA. That means <b>your email address, your user ID, a
+name from Apple or Google, your password as a hash if you use one, and for each sign-in session
+the IP address, the approximate area worked out from it, and the device type are transferred to
+and stored outside the EU/EEA</b>.</p>
 <p><b>The backup itself is not.</b> Your reminders, their history, your places, your display name
 and your push tokens live in a database in <b>North Europe</b> and do not leave the EU.</p>
 <p>The transfer takes place under the safeguards agreed in the data processing agreement with
@@ -199,16 +221,23 @@ processes data for us is bound by agreements that give your data the same protec
 policy. An account is needed only for backup, friends and shared reminders.</p>
 
 <h3>Retention, rights, children, changes</h3>
-<p>Data is kept while you have an account. Database backups are retained for 14 days and then
-overwritten. Without an account everything lives only on the phone and is gone when you delete
+<p>Data is kept while you have an account. After you delete the account, only the empty rows
+described above remain. Database backups are retained for 14 days and then overwritten. Deleted
+content can therefore remain in a backup for up to 14 days, until it is overwritten. The
+server's request log is kept for 90 days. Without an account everything lives only on the phone and is gone when you delete
 the app. You can withdraw your consent at any time: turn places off under Settings → Location,
 sign out, or delete your account. Under GDPR you have rights of access, rectification, erasure, restriction and
 portability — deletion is self-service in the app, a copy of your reminders, their history and
 places is under Settings → Your data → Export as CSV, and everything else is by email. You may
 complain to the Danish Data Protection Agency
 (<a href="https://www.datatilsynet.dk">Datatilsynet</a>). Hugin is not directed at children under
-13. Changes to this policy update the date at the top, and material changes are announced in the
-app.</p>
+13. When this policy changes, the change is written on this page and the date at the top is
+updated.</p>
+
+<h3 id="delete-account">Delete your account without the app</h3>
+<p>Write to <a href="mailto:hugin@thore.me">hugin@thore.me</a> from the address you sign in with
+(with Hide My Email, give your display name or friend code), and we delete the account as
+described above within 30 days.</p>
 </div>
 
 <footer><a href="/">Hugin</a> · <a href="/tos/">Vilkår</a> · <a href="/support/">Support</a></footer>
